@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# 가상환경
+venv/
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# HuggingFace / model cache
+.cache/
+data/.cache/

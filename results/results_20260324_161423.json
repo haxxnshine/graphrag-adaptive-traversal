@@ -1,0 +1,10 @@
+{
+  "results": [],
+  "llm_stats": {
+    "llm_calls": 0,
+    "total_tokens": 0,
+    "avg_tokens_per_call": 0
+  },
+  "n_samples": 10,
+  "mode": "quick"
+}
